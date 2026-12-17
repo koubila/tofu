@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="Le tofu, de ses origines chinoises aux cuisines d'Asie : histoire, fabrication, nutrition, écologie et Nouvel An lunaire 2027.">
+  <title>Tofu — Une histoire de graines, de gestes et de traditions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --paper:#f5f1e8;--paper2:#ebe5d8;--ink:#252c25;--muted:#667064;
+      --green:#536b52;--green2:#314b3b;--sage:#dce4d5;--red:#a64d3e;
+      --line:rgba(37,44,37,.15);--serif:"Playfair Display",Georgia,serif;
+      --sans:"DM Sans",Arial,sans-serif;--max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}
+    img{display:block;width:100%;height:100%;object-fit:cover}
+    a{color:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--green)}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12}
+    h1{font-size:clamp(3.2rem,8vw,7.2rem);letter-spacing:-.055em;max-width:820px;margin:18px 0}
+    h2{font-size:clamp(2.2rem,5vw,4.2rem);letter-spacing:-.04em;margin-bottom:20px}
+    h3{font-size:1.55rem;margin-bottom:10px}
+    p{color:#51594f}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(245,241,232,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:var(--serif);font-size:1.4rem;text-decoration:none;letter-spacing:.02em}
+    .brand span{color:var(--red)}
+    .navlinks{display:flex;align-items:center;gap:22px}
+    .navlinks a{font-size:.78rem;text-decoration:none;color:#596155}
+    .navlinks a:hover{color:var(--red)}
+    .menu-btn{display:none;border:1px solid var(--line);background:transparent;padding:9px 12px;border-radius:30px;font:inherit}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:5%;padding:68px 0 84px}
+    .hero-copy{padding:20px 0}
+    .hero-copy .lead{font-size:1.13rem;max-width:530px;line-height:1.8}
+    .hero-meta{display:flex;align-items:center;gap:14px;margin-top:34px;color:var(--muted);font-size:.78rem}
+    .hero-meta:before{content:"";width:42px;height:1px;background:var(--red)}
+    .hero-visual{height:570px;position:relative}
+    .hero-visual img{border-radius:48% 48% 8px 8px;filter:saturate(.82)}
+    .hero-stamp{position:absolute;bottom:32px;left:-42px;background:var(--red);color:#fff;border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:1.15rem;line-height:1.15;transform:rotate(-9deg);box-shadow:0 12px 30px #0002}
+    .hero-caption{position:absolute;right:0;bottom:-30px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+    .intro-band{background:var(--green2);color:#f5f1e8;padding:35px 0}
+    .intro-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .intro-band p{color:#e2e8de;margin:0;max-width:760px;font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.35}
+    .intro-band .kanji{font-family:serif;font-size:3.3rem;color:#c5d0bd;white-space:nowrap}
+    section{padding:112px 0}
+    .section-head{max-width:700px;margin-bottom:48px}
+    .section-head p{max-width:620px}
+    .origin-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+    .photo-tall{height:570px;position:relative}
+    .photo-tall img{border-radius:4px 150px 4px 4px}
+    .photo-note{position:absolute;bottom:22px;right:-24px;background:var(--paper);padding:16px 20px;max-width:220px;font-family:var(--serif);font-size:1.1rem;box-shadow:0 8px 30px #0001}
+    .timeline{border-left:1px solid #aeb8a7;margin:30px 0 0 8px;padding-left:26px}
+    .timeline-item{position:relative;margin:0 0 23px}
+    .timeline-item:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--red);left:-31px;top:8px}
+    .timeline-item strong{display:block;color:var(--green2);font-size:.88rem;margin-bottom:3px}
+    .timeline-item p{margin:0;font-size:.92rem}
+    .note{font-size:.78rem;color:#7a8176;border-top:1px solid var(--line);padding-top:14px;margin-top:22px}
+    .countries{background:var(--paper2)}
+    .country-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .country-card{background:var(--paper);padding:0 0 22px;min-width:0}
+    .country-card .thumb{height:210px;overflow:hidden}
+    .country-card .thumb img{transition:transform .5s}
+    .country-card:hover img{transform:scale(1.04)}
+    .country-card .body{padding:20px 20px 0}
+    .country-card .country{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+    .country-card p{font-size:.88rem;margin-bottom:0}
+    .country-card h3{margin:8px 0}
+    .method-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:center}
+    .method-photo{height:510px}
+    .method-photo img{border-radius:160px 4px 4px 4px}
+    .steps{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+    .step{border-top:1px solid var(--line);padding-top:14px}
+    .step b{font-family:var(--serif);font-size:1.5rem;color:var(--red);font-weight:500}
+    .step h3{font-family:var(--sans);font-size:.95rem;font-weight:700;margin:5px 0}
+    .step p{font-size:.85rem;margin:0}
+    .cheese-note{margin-top:32px;padding:24px 26px;background:var(--sage);border-left:3px solid var(--green)}
+    .cheese-note h3{font-size:1.35rem}
+    .cheese-note p{font-size:.91rem;margin:0}
+    .nutrition{background:#e2e8dc}
+    .nutrition-layout{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+    .nutrition-photo{height:490px}
+    .nutrition-photo img{border-radius:4px 4px 150px 4px}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+    .stat{padding:19px;background:rgba(255,255,255,.55)}
+    .stat strong{font-family:var(--serif);font-size:2rem;color:var(--green2);display:block;line-height:1.1}
+    .stat span{font-size:.76rem;color:var(--muted)}
+    .smallprint{font-size:.78rem;color:#6b7568}
+    .eco{background:var(--green2);color:var(--paper)}
+    .eco p{color:#d7dfd4}
+    .eco .eyebrow{color:#c4d2bc}
+    .eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+    .eco-photo{height:490px}
+    .eco-photo img{border-radius:48% 48% 4px 4px}
+    .bars{margin:30px 0}
+    .bar-row{margin:18px 0}
+    .bar-label{display:flex;justify-content:space-between;font-size:.83rem;margin-bottom:7px;color:#f5f1e8}
+    .track{height:9px;background:#ffffff25;border-radius:20px;overflow:hidden}
+    .fill{height:100%;background:#c9d6bd;border-radius:20px}
+    .fill.tofu{width:3.2%}.fill.cheese{width:24%}.fill.beef{width:100%;background:#c87965}
+    .eco-caveat{font-size:.75rem;color:#c3d0c0;border-top:1px solid #ffffff30;padding-top:16px}
+    .lunar{background:#eee3d7;position:relative;overflow:hidden}
+    .lunar:after{content:"羊";position:absolute;right:3%;top:2%;font-family:serif;font-size:clamp(12rem,30vw,27rem);color:#a64d3e0d;pointer-events:none}
+    .lunar-grid{display:grid;grid-template-columns:1fr .8fr;gap:8%;align-items:center;position:relative;z-index:1}
+    .lunar-art{height:470px;position:relative}
+    .lunar-art img{border-radius:4px 140px 4px 4px}
+    .date-card{position:absolute;bottom:24px;left:-28px;background:var(--red);color:#fff;padding:22px 25px;min-width:180px}
+    .date-card strong{display:block;font-family:var(--serif);font-size:2rem;font-weight:500}
+    .date-card span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+    .lunar-copy h2{max-width:600px}
+    .lunar-copy .chinese{font-family:serif;font-size:1.4rem;color:var(--red);letter-spacing:.1em}
+    .closing{padding:75px 0;text-align:center}
+    .closing h2{max-width:800px;margin:15px auto 20px}
+    .closing p{max-width:620px;margin:0 auto}
+    footer{background:#202b23;color:#dfe6dc;padding:34px 0}
+    footer .wrap{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}
+    footer p{color:#b7c1b4;font-size:.75rem;margin:5px 0}
+    footer a{color:#dfe6dc}
+    .sources{max-width:760px}
+    .sources summary{cursor:pointer;font-size:.8rem;color:#dfe6dc}
+    .sources ul{font-size:.74rem;color:#b7c1b4;padding-left:18px}
+    .sources li{margin:7px 0}
+    @media(max-width:900px){
+      .navlinks{gap:12px}.navlinks a{font-size:.7rem}
+      .hero{min-height:0;grid-template-columns:1fr 1fr;gap:4%}.hero-visual{height:470px}
+      .country-grid{grid-template-columns:repeat(2,1fr)}
+      .origin-grid,.method-grid,.nutrition-layout,.eco-grid,.lunar-grid{gap:5%}
+    }
+    @media(max-width:650px){
+      .wrap{width:min(100% - 34px,var(--max))}
+      .nav{height:64px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:18px 24px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      .navlinks.open{display:flex}.navlinks a{font-size:.9rem}
+      .hero{display:flex;flex-direction:column;align-items:stretch;padding:45px 0 70px;gap:25px}
+      h1{font-size:clamp(3.3rem,16vw,5.3rem)}
+      .hero-visual{height:390px;margin:0 0 12px 22px}
+      .hero-stamp{width:90px;height:90px;left:-22px;font-size:1rem}
+      .intro-band .wrap{align-items:flex-start}.intro-band .kanji{font-size:2.2rem}
+      section{padding:76px 0}
+      .origin-grid,.method-grid,.nutrition-layout,.eco-grid,.lunar-grid{grid-template-columns:1fr;gap:34px}
+      .photo-tall,.method-photo,.nutrition-photo,.eco-photo{height:360px}
+      .photo-note{right:-8px;max-width:180px}
+      .country-grid{gap:12px}
+      .country-card .thumb{height:150px}.country-card .body{padding:15px 13px 0}
+      .country-card h3{font-size:1.25rem}.country-card p{font-size:.8rem}
+      .steps{gap:16px}
+      .lunar-art{height:350px;margin-left:20px}
+      .date-card{left:-18px;bottom:15px}
+      .closing{padding:58px 0}
+      footer .wrap{flex-direction:column}
+    }
+    @media(max-width:390px){.country-grid{grid-template-columns:1fr}.country-card .thumb{height:205px}.stats{gap:8px}.stat{padding:14px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#accueil">TOFU<span>.</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#origines">Origines</a><a href="#asie">En Asie</a><a href="#fabrication">Fabrication</a>
+      <a href="#bienfaits">Bienfaits</a><a href="#ecologie">Écologie</a><a href="#2027">Lunaire 2027</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero" id="accueil">
+    <div class="hero-copy">
+      <div class="eyebrow">Une histoire de graines, de gestes et de traditions</div>
+      <h1>Le tofu,<br>bien plus<br>qu'un bloc blanc.</h1>
+      <p class="lead">Né en Chine il y a près de deux millénaires, le tofu a traversé les frontières et les cuisines. Discret en apparence, il raconte une histoire de savoir-faire, d'adaptation et de partage.</p>
+      <div class="hero-meta">Un voyage culinaire au cœur de l'Asie</div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Bol de cuisine végétale aux ingrédients frais">
+      <div class="hero-stamp">豆腐<br>DOUFU</div>
+      <div class="hero-caption">Simplicité · équilibre · transmission</div>
+    </div>
+  </section>
+
+  <div class="intro-band">
+    <div class="wrap"><p>« Le tofu ne cherche pas à imposer son goût. Il accueille celui des ingrédients qui l'entourent. »</p><div class="kanji" aria-hidden="true">豆腐</div></div>
+  </div>
+
+  <section id="origines">
+    <div class="wrap origin-grid">
+      <div class="photo-tall">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85" alt="Assiette végétale composée de légumes et de produits frais">
+        <div class="photo-note">Une préparation ancienne, toujours vivante.</div>
+      </div>
+      <div>
+        <div class="section-head">
+          <div class="eyebrow">01 — Aux sources</div>
+          <h2>Une histoire venue de Chine</h2>
+          <p>Le tofu — 豆腐, souvent transcrit <em>dòufu</em> — est fabriqué à partir de soja. Son histoire est ancienne, mais ses débuts exacts restent difficiles à établir.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item"><strong>Une origine chinoise</strong><p>Les traditions attribuent souvent son invention à Liu An, prince de Huainan, au II<sup>e</sup> siècle avant notre ère. Cette histoire est célèbre, mais elle relève davantage de la tradition que d'une preuve contemporaine.</p></div>
+          <div class="timeline-item"><strong>Une diffusion en Asie</strong><p>Au fil des siècles, les techniques de fabrication et les usages du tofu se diffusent vers le Japon, la Corée et l'Asie du Sud-Est.</p></div>
+          <div class="timeline-item"><strong>Des cuisines, des identités</strong><p>Chaque région adapte les textures, les assaisonnements et les cuissons à ses propres habitudes culinaires.</p></div>
+        </div>
+        <p class="note">Le tofu est parfois appelé « fromage de soja » en français. C'est une comparaison de texture et de procédé, pas un produit laitier.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="countries" id="asie">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">02 — Un ingrédient, mille expressions</div>
+        <h2>Le tofu voyage et se transforme</h2>
+        <p>La même base — le soja caillé — prend des formes très différentes selon les pays, les régions et les traditions familiales.</p>
+      </div>
+      <div class="country-grid">
+        <article class="country-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=85" alt="Plat asiatique cuisiné aux légumes"></div>
+          <div class="body"><div class="country">Chine · 豆腐 dòufu</div><h3>La terre d'origine</h3><p>Mapo tofu relevé au poivre du Sichuan, tofu soyeux dans les soupes, tofu fermenté en condiment ou tofu puant dégusté dans la rue.</p></div>
+        </article>
+        <article class="country-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498654896293-37a137e477b8?auto=format&fit=crop&w=800&q=85" alt="Repas japonais présenté dans de petits bols"></div>
+          <div class="body"><div class="country">Japon · 豆腐 tōfu</div><h3>La délicatesse</h3><p>Hiyayakko servi froid avec gingembre et ciboule, agedashi tofu frit puis nappé de bouillon, ou tofu soyeux dans une soupe miso.</p></div>
+        </article>
+        <article class="country-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Bol de soupe asiatique"></div>
+          <div class="body"><div class="country">Corée · 두부 dubu</div><h3>Le réconfort</h3><p>Le sundubu-jjigae est un ragoût pimenté au tofu très tendre. Le dubu-jorim, lui, est braisé dans une sauce savoureuse.</p></div>
+        </article>
+        <article class="country-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=85" alt="Bol-repas composé de légumes et d'ingrédients variés"></div>
+          <div class="body"><div class="country">Vietnam · đậu phụ</div><h3>Le goût du quotidien</h3><p>Đậu phụ sốt cà chua, tofu frit à la citronnelle ou bún đậu mắm tôm : il accompagne herbes fraîches, sauces et plats populaires.</p></div>
+        </article>
+      </div>
+      <p class="note">On trouve aussi le tahu goreng en Indonésie et de nombreuses déclinaisons à Taïwan, en Thaïlande et dans toute l'Asie du Sud-Est.</p>
+    </div>
+  </section>
+
+  <section id="fabrication">
+    <div class="wrap method-grid">
+      <div class="method-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85" alt="Ingrédients végétaux frais disposés dans un plat"></div>
+      <div>
+        <div class="eyebrow">03 — Le savoir-faire</div>
+        <h2>Du soja au tofu : l'art de faire cailler</h2>
+        <p>Le principe est simple : extraire les protéines du soja dans un lait végétal, les faire coaguler, puis égoutter et presser le caillé obtenu.</p>
+        <div class="steps">
+          <div class="step"><b>01</b><h3>Tremper &amp; broyer</h3><p>Les graines de soja sont réhydratées puis broyées avec de l'eau.</p></div>
+          <div class="step"><b>02</b><h3>Chauffer &amp; filtrer</h3><p>Le mélange est chauffé et filtré pour obtenir le lait de soja.</p></div>
+          <div class="step"><b>03</b><h3>Faire coaguler</h3><p>Un coagulant, comme le nigari ou le sulfate de calcium, rassemble les protéines.</p></div>
+          <div class="step"><b>04</b><h3>Égoutter &amp; presser</h3><p>Le caillé est égoutté et pressé. Plus il est pressé, plus le tofu devient ferme.</p></div>
+        </div>
+        <div class="cheese-note">
+          <h3>Un cousinage avec le fromage… et une histoire de « formage »</h3>
+          <p>Le tofu et le fromage partagent une idée technique : faire coaguler un liquide, séparer le caillé du liquide restant, puis éventuellement le presser. Mais les matières premières et les coagulants diffèrent : soja pour le tofu, lait animal pour le fromage. Le fromage peut aussi faire intervenir ferments et affinage. <br><br>Le mot français <em>fromage</em> vient de l'ancien français <em>formage</em>, issu du latin médiéval <em>formaticum</em>, « moulé dans une forme ». « Formage » est devenu « fromage » par métathèse, un déplacement de sons. Ce n'est pas un abus de langage : c'est une évolution naturelle de la langue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="nutrition" id="bienfaits">
+    <div class="wrap nutrition-layout">
+      <div>
+        <div class="eyebrow">04 — Dans l'assiette</div>
+        <h2>Un aliment simple, une vraie richesse nutritionnelle</h2>
+        <p>Le tofu est une source de protéines végétales. Il apporte également des lipides majoritairement insaturés, du fer et, selon le coagulant utilisé, du calcium.</p>
+        <div class="stats">
+          <div class="stat"><strong>12–16 g</strong><span>de protéines pour 100 g environ</span></div>
+          <div class="stat"><strong>120–150</strong><span>kcal pour 100 g environ</span></div>
+          <div class="stat"><strong>0 mg</strong><span>de cholestérol</span></div>
+          <div class="stat"><strong>0 g</strong><span>de lactose naturellement</span></div>
+        </div>
+        <p class="smallprint">Valeurs indicatives pour du tofu ferme : elles varient selon la recette, la teneur en eau et le procédé de fabrication. Le tofu est un aliment contenant du soja, allergène à prendre en compte.</p>
+      </div>
+      <div class="nutrition-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85" alt="Repas équilibré composé de légumes et de céréales"></div>
+    </div>
+  </section>
+
+  <section class="eco" id="ecologie">
+    <div class="wrap eco-grid">
+      <div class="eco-photo"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85" alt="Champs cultivés sous une lumière douce"></div>
+      <div>
+        <div class="eyebrow">05 — Manger et mesurer son impact</div>
+        <h2>Une empreinte carbone généralement plus légère</h2>
+        <p>Produire des protéines végétales demande en moyenne moins de ressources et génère moins d'émissions que produire de nombreuses protéines animales. Le tofu peut donc être une alternative intéressante lorsqu'il remplace une partie de la viande ou du fromage.</p>
+        <div class="bars">
+          <div class="bar-row"><div class="bar-label"><span>Tofu</span><strong>3,2 kg CO₂e / kg</strong></div><div class="track"><div class="fill tofu"></div></div></div>
+          <div class="bar-row"><div class="bar-label"><span>Fromage</span><strong>23,9 kg CO₂e / kg</strong></div><div class="track"><div class="fill cheese"></div></div></div>
+          <div class="bar-row"><div class="bar-label"><span>Bœuf (élevage allaitant)</span><strong>99,5 kg CO₂e / kg</strong></div><div class="track"><div class="fill beef"></div></div></div>
+        </div>
+        <p class="eco-caveat">Ordres de grandeur mondiaux issus de la base Poore &amp; Nemecek (2018), relayée par Our World in Data. Les résultats varient selon les méthodes, les lieux de production et les filières. Le soja peut aussi être associé à la déforestation : privilégier une origine traçable, idéalement européenne, et une production responsable. Les émissions affichées ne sont pas une promesse pour chaque produit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lunar" id="2027">
+    <div class="wrap lunar-grid">
+      <div class="lunar-art">
+        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1100&q=85" alt="Décor festif rouge et doré pour le Nouvel An lunaire">
+        <div class="date-card"><span>Nouvel An lunaire</span><strong>06.02.2027</strong><span>Année de la Chèvre de Feu</span></div>
+      </div>
+      <div class="lunar-copy">
+        <div class="eyebrow">06 — Une nouvelle année à célébrer</div>
+        <div class="chinese">春节 · 春節</div>
+        <h2>2027 : l'année de la Chèvre de Feu</h2>
+        <p>Le samedi 6 février 2027 marquera le début du Nouvel An lunaire et l'entrée dans l'année du signe de la Chèvre — parfois traduit par Mouton ou Bélier selon les langues et les traditions — associée à l'élément Feu.</p>
+        <p>Dans le zodiaque chinois, la Chèvre est souvent associée à la douceur, la créativité, la sensibilité et le sens du collectif. Le rouge, les retrouvailles, les repas partagés et les souhaits de prospérité rythment les célébrations.</p>
+        <p>Le tofu, ingrédient familier de nombreuses cuisines asiatiques, s'inscrit lui aussi dans cette culture du repas partagé : un aliment humble, adaptable et profondément ancré dans les habitudes quotidiennes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div class="eyebrow">Pour aller plus loin</div>
+      <h2>Un petit bloc de tofu. Une grande histoire de culture et de transmission.</h2>
+      <p>De la Chine ancienne aux tables d'aujourd'hui, le tofu rappelle qu'un ingrédient peut traverser les siècles sans cesser de se réinventer. À découvrir, à cuisiner et surtout à partager.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><div class="brand">TOFU<span>.</span></div><p>Histoire, cuisine et cultures d'Asie.</p></div>
+    <details class="sources">
+      <summary>Sources et références</summary>
+      <ul>
+        <li><a href="https://www.atlasofheritage.com/foodways/tofu-history-origins/" target="_blank" rel="noopener">Atlas of Heritage — Tofu history and origins</a> (mise en perspective des récits d'origine).</li>
+        <li><a href="https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_SOYBEAN.pdf" target="_blank" rel="noopener">FAO — Soybean post-harvest compendium</a> (préparation du tofu).</li>
+        <li><a href="https://www.cnrtl.fr/definition/fromage" target="_blank" rel="noopener">CNRTL — Étymologie de « fromage »</a>.</li>
+        <li><a href="https://www.dictionnaire-academie.fr/article/DNP1291" target="_blank" rel="noopener">Académie française — « Formage » et métathèse</a>.</li>
+        <li><a href="https://ourworldindata.org/grapher/food-footprints" target="_blank" rel="noopener">Our World in Data — Empreinte environnementale des aliments</a> (données Poore &amp; Nemecek, 2018).</li>
+        <li><a href="https://www.si.edu/spotlight/lunar-year-goat" target="_blank" rel="noopener">Smithsonian — 2027, Year of the Goat</a>.</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+<script>
+  const menuButton = document.querySelector('.menu-btn');
+  const nav = document.querySelector('.navlinks');
+  menuButton.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>
